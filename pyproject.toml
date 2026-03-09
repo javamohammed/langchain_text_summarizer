@@ -1,7 +1,7 @@
 [project]
 name = "langchain-text-summarizer"
 version = "0.1.0"
-description = "Add your description here"
+description = "An AI-powered text summarization web application built with Python, LangChain, Google Gemini Flash, and Gradio. The app allows users to paste text or upload TXT/PDF files and generate concise summaries with customizable language and length. It also includes word counting, a clean UI, and downloadable summaries."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
