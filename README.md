@@ -156,6 +156,9 @@ MIT License
 
 ---
 
-# Author
+## Author
 
-Built with ❤️ using **Python, LangChain, Gemini, and Gradio**.
+Developed by **MOHAMMED AOULAD BOUCHTA**
+
+- GitHub: https://github.com/javamohammed
+- Technologies: Python, LangChain, Gemini Flash, Gradio
